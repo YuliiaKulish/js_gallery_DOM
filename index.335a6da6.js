@@ -1,0 +1,2 @@
+var e=function(){var e=document.getElementById("largeImg"),t=document.getElementById("thumbs");e&&t&&t.addEventListener("click",function(t){if(t.target instanceof Element){var n=t.target.closest("a");if(n){t.preventDefault();var a=n.href;if(a){e.src=a;var r=n.querySelector("img");e.alt=r&&r.alt?r.alt:""}}}})};"loading"===document.readyState?document.addEventListener("DOMContentLoaded",e):e();
+//# sourceMappingURL=index.335a6da6.js.map
